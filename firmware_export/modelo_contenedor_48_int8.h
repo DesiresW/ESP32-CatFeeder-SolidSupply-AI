@@ -1,0 +1,1 @@
+#pragma once#include <cstdint>extern const unsigned char modelo_contenedor_48_int8[];extern const unsigned int modelo_contenedor_48_int8_len;

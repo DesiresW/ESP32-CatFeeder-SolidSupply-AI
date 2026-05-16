@@ -1,14 +1,12 @@
 # IA para monitoreo de suministro sólido en comedero inteligente
 
 <p align="center">
-  <video src="visualizacion/render/video_contenedor_animado.mp4" controls width="100%">
-    Tu navegador no soporta la reproducción directa del video.
-  </video>
+  <img src="visualizacion/render/gif.gif" alt="Animación del comportamiento del contenedor de suministro sólido" width="100%">
 </p>
 
 <p align="center">
   <a href="visualizacion/render/video_contenedor_animado.mp4">
-    Ver animación del comportamiento del contenedor
+    Ver video completo de la animación
   </a>
 </p>
 
